@@ -4,7 +4,7 @@
 
 The framework combines physically structured oscillatory memory with recurrent neural dynamics to capture environmental memory effects, improve long-horizon forecasting, and investigate the relationship between learned memory dynamics and underlying physical parameters.
 
-The proposed architecture, **Hybrid Structured-GRU**, integrates parameter-conditioned memory poles, structured latent memory evolution, a GRU-based recurrent representation, and a structured residual correction.
+The proposed architecture, **Hybrid Structured-GRU** named **Q-MERON**, integrates parameter-conditioned memory poles, structured latent memory evolution, a GRU-based recurrent representation, and a structured residual correction.
 
 ---
 
