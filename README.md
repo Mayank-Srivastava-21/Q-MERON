@@ -326,33 +326,7 @@ Performance is separated according to the bath decay parameter:
 
 This provides a comparison of model performance across different environmental memory regimes.
 
-### 6.5 BLP Non-Markovianity Analysis
-
-The framework also evaluates a fixed pair of quantum trajectories using a discrete Breuer-Laine-Piilo (BLP) information-backflow measure.
-
-The trace distance is:
-
-$$
-D(\rho_1,\rho_2)
-=
-\frac{1}{2}
-\left\|
-\mathbf{r}_1-\mathbf{r}_2
-\right\|_2
-$$
-
-The discrete backflow measure is calculated as:
-
-$$
-\mathcal{N}_{\mathrm{BLP}}
-=
-\sum_i
-\max(0,D_{i+1}-D_i)\Delta t_i
-$$
-
-This measures the accumulated positive increments in trace distance for the selected pair of trajectories.
-
-### 6.6 Physical Memory-Pole Diagnostics
+### 6.5 Physical Memory-Pole Diagnostics
 
 The learned decay rates and oscillation frequencies are compared against their corresponding physical parameters.
 
