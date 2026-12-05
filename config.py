@@ -1,6 +1,6 @@
 import torch
 
-SEEDS = [0, 42]
+SEEDS = [0, 42, 123]
 
 DEVICE = torch.device(
     "cuda" if torch.cuda.is_available() else "cpu"
